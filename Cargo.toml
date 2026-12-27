@@ -1,0 +1,15 @@
+[package]
+name = "deadband-filter"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Exact-semantics deadband filters (report-on-exception, hysteresis, integer) for telemetry and control: strict boundary, bounded suppressed error, NaN-safe, zero dependencies, no_std"
+repository = "https://github.com/SuperInstance/deadband-filter"
+homepage = "https://github.com/SuperInstance/deadband-filter"
+documentation = "https://docs.rs/deadband-filter"
+readme = "README.md"
+keywords = ["deadband", "hysteresis", "telemetry", "control", "filter"]
+categories = ["embedded", "science", "no-std"]
+
+[dependencies]
